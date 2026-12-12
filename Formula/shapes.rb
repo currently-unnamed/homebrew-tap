@@ -1,25 +1,25 @@
 class Shapes < Formula
   desc "architecture diagrams, driven like vim — a terminal diagramming tool with an ontology under it"
   homepage "https://github.com/currently-unnamed/shapes"
-  version "0.1.7"
+  version "1.0.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v0.1.7/vim-shapes-aarch64-apple-darwin.tar.xz"
-      sha256 "4471ed9c77becbef5cba5437f37e3b776d3c4baa619e5f6ace63ecee1d07b320"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.0.2/shapes-aarch64-apple-darwin.tar.xz"
+      sha256 "cf8298339a589598a43264110dc87d000651df3091380b8857cb4b3803d360ce"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v0.1.7/vim-shapes-x86_64-apple-darwin.tar.xz"
-      sha256 "6ca16cf304ef11e8a2a9169d5a4193c7451a691d0a4fd87991ec6067a7e86f2e"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.0.2/shapes-x86_64-apple-darwin.tar.xz"
+      sha256 "74cdb3cd9f373f2cc46251b6edad92d59a36cc3014ce7a1f28275b34e831526f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v0.1.7/vim-shapes-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b61c1a96e1471a62c853631ac8e08e636c3d4f471891fc7256bfb600563cdefd"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.0.2/shapes-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bea29f6bd9d2c81c73eedf67a764e0777d5ce1c68fe13c5490091e05f3769dcf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v0.1.7/vim-shapes-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b2ab69090689158d515faa9d064fd4561ba15b1aa9262af9ab6b19c1b6190f25"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.0.2/shapes-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b7a2eeb2ffed24ad34c09f34ef875f32ff39d484fd6f7a8722cba885fae42bc8"
     end
   end
   license "MIT"
@@ -47,21 +47,18 @@ class Shapes < Formula
     end
   end
 
-  # 0.1.7 was released under the app's former name, vim-shapes: its archives and the
-  # binary inside them are still called that, so the binary is renamed as it is installed.
-  # The next release is built as shapes and its generated formula replaces this one.
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "vim-shapes" => "shapes"
+      bin.install "shapes"
     end
     if OS.mac? && Hardware::CPU.intel?
-      bin.install "vim-shapes" => "shapes"
+      bin.install "shapes"
     end
     if OS.linux? && Hardware::CPU.arm?
-      bin.install "vim-shapes" => "shapes"
+      bin.install "shapes"
     end
     if OS.linux? && Hardware::CPU.intel?
-      bin.install "vim-shapes" => "shapes"
+      bin.install "shapes"
     end
 
     install_binary_aliases!
