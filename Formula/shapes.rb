@@ -1,25 +1,25 @@
 class Shapes < Formula
   desc "architecture diagrams, driven like vim — a terminal diagramming tool with an ontology under it"
   homepage "https://github.com/currently-unnamed/shapes"
-  version "1.3.2"
+  version "1.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.3.2/shapes-aarch64-apple-darwin.tar.xz"
-      sha256 "ebebf493f0f0f51e2e586ab682cd776155b7a0e9ef3a663f0f9f27de6f9cc554"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.4.0/shapes-aarch64-apple-darwin.tar.xz"
+      sha256 "421525a30949ae01986f7d28547182c421350b44c0894a149bdc2a5a213815b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.3.2/shapes-x86_64-apple-darwin.tar.xz"
-      sha256 "cfe766887d42ff526bc88f9cea1f1d9967974518eceec3e57678c7b5e4169c81"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.4.0/shapes-x86_64-apple-darwin.tar.xz"
+      sha256 "e89a17f081f794f134a65f782b7a271681294b122b0e02c54e3ec5d0de30435c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.3.2/shapes-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5f74bd0701b1e7a8ad88a83169af108cbf1fbc9f4b5664780635a4a2a9db81ea"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.4.0/shapes-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "08203820a64f60d186dc21b8c1c5c353a32b2ebaa3eab11d4dc04ef1fabaa1ac"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.3.2/shapes-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "861c580a1eef84f5cf5939353fb747840250a452d14765f2cd363cc94ef407ae"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.4.0/shapes-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f69570009cf784c92d20bca55771731a94cc191e7ff5df50668e7193ed5a7b16"
     end
   end
   license "MIT"
