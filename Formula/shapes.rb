@@ -1,25 +1,25 @@
 class Shapes < Formula
   desc "architecture diagrams, driven like vim — a terminal diagramming tool with an ontology under it"
   homepage "https://github.com/currently-unnamed/shapes"
-  version "1.9.0"
+  version "1.10.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.9.0/shapes-aarch64-apple-darwin.tar.xz"
-      sha256 "caf7271c391f44a3cd2f463e4fc700bf8004e67c00de7efbe5d3ad6cfc43cdc9"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.10.0/shapes-aarch64-apple-darwin.tar.xz"
+      sha256 "4420748cfff940a0fdfabfa6cf424d9c6cc48c7f3cc1980cdc6c4ebfdceb4880"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.9.0/shapes-x86_64-apple-darwin.tar.xz"
-      sha256 "71db1afa0c5df1989e8b59f4406ddffc3985d33e28912fb6e3edafa1da5efe2a"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.10.0/shapes-x86_64-apple-darwin.tar.xz"
+      sha256 "bfe12fb4e92034dbda68c03e6d0d16287456868e07542b697c46689c736a8cfd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.9.0/shapes-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "620894d5c96dba397a95df648f9006a370e54990a75112f29d60b3c46ed8103e"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.10.0/shapes-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "85523f980a7b22a9f5553bb72cc922cb85af9b2e4a5fb36963bc86de26448854"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.9.0/shapes-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "aab4d94be4a64b290049a51ffc4e75a46e43746f238e279c58a5764d12d5573b"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.10.0/shapes-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d72fe66d56701db4abe207b4b1d4770bf956d56847bde5727d207881f9c99ad7"
     end
   end
   license "MIT"
