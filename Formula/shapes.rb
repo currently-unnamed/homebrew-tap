@@ -1,25 +1,25 @@
 class Shapes < Formula
   desc "architecture diagrams, driven like vim — a terminal diagramming tool with an ontology under it"
   homepage "https://github.com/currently-unnamed/shapes"
-  version "1.15.0"
+  version "1.16.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.15.0/shapes-aarch64-apple-darwin.tar.xz"
-      sha256 "ce97490b5792e3d5adb2371049151b43acae166cdefcea877f629b6d1578a9bb"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.16.0/shapes-aarch64-apple-darwin.tar.xz"
+      sha256 "6d768c78e1eb4cae85bc2648d6381215c78c4ab4fceaf49a67a62d5251604b6f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.15.0/shapes-x86_64-apple-darwin.tar.xz"
-      sha256 "9d8e374117bd7486e63e68eb1cd230811e4b92a65266742efb25dafa8f8d30cc"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.16.0/shapes-x86_64-apple-darwin.tar.xz"
+      sha256 "e6884687f541aa0f983e5c6db4c30cfb7892a017f4dc09ae9261b9855f8215f1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.15.0/shapes-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d47f562fe119161cbb6d026ed3d6a4943517f44b81b7f0a3be0984a0b8968186"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.16.0/shapes-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "788b753a9493d601a189b4818e8d0f37c0e2fd17ef682ead4b26da5cc41144e6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.15.0/shapes-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d18c647d0ba2a961511fe64f804065f1d976ba710afc034d0ec0abab0ca72a1c"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.16.0/shapes-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "180b00dec57f7fb3bdb5f6af6aa9c8308005d49693cfffdca100d57ec1cdac6e"
     end
   end
   license "MIT"
