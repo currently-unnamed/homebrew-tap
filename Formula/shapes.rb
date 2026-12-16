@@ -1,28 +1,28 @@
 class Shapes < Formula
   desc "architecture diagrams, driven like vim — a terminal diagramming tool with an ontology under it"
   homepage "https://github.com/currently-unnamed/shapes"
-  version "1.18.0"
+  version "1.18.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.0/shapes-aarch64-apple-darwin.tar.xz"
-      sha256 "8c32a28d7f7aba1e2566fa5f5ff8435276616d4813a38dac4f731d3090826004"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.1/shapes-aarch64-apple-darwin.tar.xz"
+      sha256 "0d167a397b8752819113555565649344da0719f6bd393490e6b0440fda2c8edf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.0/shapes-x86_64-apple-darwin.tar.xz"
-      sha256 "538c240357c4d9b4a04e1e8c0018681436a12cb193b1666ee3e8b6e639ad9f5f"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.1/shapes-x86_64-apple-darwin.tar.xz"
+      sha256 "562ba150df27045f4521e64216a758252be28deddc0d42a45ae0ab1d2246bdc0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.0/shapes-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "587aa0eef944499f57dea0e6c4127337b31943f53f2b47ac9f4446fde923e3da"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.1/shapes-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3cc3d77350e842c65b7d166e8d0be3411dc40368ec3f361c16c7968bd78b5862"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.0/shapes-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "77ff523d10fa87bc447bd0de2418616a7fc7847e0832b69b520a9956ee22c867"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.1/shapes-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e0ffa0460969aaea12074674cd6b1cba5079b78d16161f501c66d79b820b228d"
     end
   end
-  license "MIT"
+  license "GPL-3.0-only"
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
