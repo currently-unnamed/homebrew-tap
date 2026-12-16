@@ -1,25 +1,25 @@
 class Shapes < Formula
   desc "architecture diagrams, driven like vim — a terminal diagramming tool with an ontology under it"
   homepage "https://github.com/currently-unnamed/shapes"
-  version "1.18.5"
+  version "1.18.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.5/shapes-aarch64-apple-darwin.tar.xz"
-      sha256 "55223b98f5d270989ec4803a4bd17cdb4c4c158f9bea54711a41cee8973c354d"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.6/shapes-aarch64-apple-darwin.tar.xz"
+      sha256 "d725c4941737a1b9b750cce3d09fcd8eda05eca86aa4f7c90d21a31d7ebc69b0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.5/shapes-x86_64-apple-darwin.tar.xz"
-      sha256 "70f42429555d5b3a81d904ba251ba9bcf62c0f2ff5e0b458f72107494fa13508"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.6/shapes-x86_64-apple-darwin.tar.xz"
+      sha256 "f637f3e1942f145254460998e9de063711fd4f3ef7de60396947db1b0d8407c0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.5/shapes-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3695f8adf85df2f15918c884663492dd3c880b7a778b0fc417dafa3438dc30be"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.6/shapes-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1e0038d9b51305436c363826395be0a7cea842ed2f02c325975ee5e933f172e7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.5/shapes-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "65dd6fa439f1458e8fca34d0c5173ff748210ab861f925312c06d993db69bcb3"
+      url "https://github.com/currently-unnamed/shapes/releases/download/v1.18.6/shapes-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a7b4bb92a9b2d833e87a66cc9293610c59f2e259a024cf79f9d5db003996f18b"
     end
   end
   license "GPL-3.0-only"
