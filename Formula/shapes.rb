@@ -1,10 +1,10 @@
 class Shapes < Formula
   desc "architecture diagrams, driven like vim — a terminal diagramming tool with an ontology under it"
   homepage "https://github.com/currently-unnamed/shapes"
-  version "1.27.0"
+  version "1.28.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/currently-unnamed/shapes/releases/download/v1.27.0/shapes-aarch64-apple-darwin.tar.xz"
-    sha256 "9433c09ccdd27d409597b9ab695a5af312c8c38a9ef983820274baa565e0888b"
+    url "https://github.com/currently-unnamed/shapes/releases/download/v1.28.0/shapes-aarch64-apple-darwin.tar.xz"
+    sha256 "3ca9e0a0cf8e3ac35154d0da3511f5b0670645ebd97c584fed18b927089e63fe"
   end
   license "GPL-3.0-only"
 
