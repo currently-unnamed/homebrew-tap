@@ -1,35 +1,15 @@
 class Shapes < Formula
   desc "architecture diagrams, driven like vim — a terminal diagramming tool with an ontology under it"
   homepage "https://github.com/currently-unnamed/shapes"
-  version "1.26.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.26.0/shapes-aarch64-apple-darwin.tar.xz"
-      sha256 "045caad4cbd33750f44c9f400c40df62817cf8d5bfe206ac3e1aa1fad75e3b5d"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.26.0/shapes-x86_64-apple-darwin.tar.xz"
-      sha256 "dc2f48c6c09d28fd1c75c233b63a5ee89dbb8c5395a04c022d995a6bc34c22ce"
-    end
-  end
-  if OS.linux?
-    if Hardware::CPU.arm?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.26.0/shapes-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "373b331cdf5121f6a2dec067bcfa29cd3de861296a1f008eca1dab30fc1de247"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/currently-unnamed/shapes/releases/download/v1.26.0/shapes-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2fefb80d1c7fbebe928e58437fadabafece59b27d8653d498923a79e16a15c5e"
-    end
+  version "1.27.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/currently-unnamed/shapes/releases/download/v1.27.0/shapes-aarch64-apple-darwin.tar.xz"
+    sha256 "9433c09ccdd27d409597b9ab695a5af312c8c38a9ef983820274baa565e0888b"
   end
   license "GPL-3.0-only"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
-    "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-pc-windows-gnu":     {},
-    "x86_64-unknown-linux-gnu":  {},
+    "aarch64-apple-darwin": {},
   }.freeze
 
   def target_triple
@@ -49,15 +29,6 @@ class Shapes < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "shapes"
-    end
-    if OS.mac? && Hardware::CPU.intel?
-      bin.install "shapes"
-    end
-    if OS.linux? && Hardware::CPU.arm?
-      bin.install "shapes"
-    end
-    if OS.linux? && Hardware::CPU.intel?
       bin.install "shapes"
     end
 
